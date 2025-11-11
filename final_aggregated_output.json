@@ -1,0 +1,326 @@
+{
+  "pdf_name": "main.pdf",
+  "path": "input/main.pdf",
+  "data": {
+    "tables": [
+      {
+        "table_id": "table_1",
+        "columns": [
+          "ID",
+          "Name",
+          "Region",
+          "Sales",
+          "Details"
+        ],
+        "rows": [
+          {
+            "row_id": 1,
+            "ID": "1",
+            "Name": "Eva",
+            "Region": "West",
+            "Sales": "239",
+            "Details": "Average"
+          },
+          {
+            "row_id": 2,
+            "ID": "2",
+            "Name": "Alice",
+            "Region": "South",
+            "Sales": "224",
+            "Details": "Excellent"
+          },
+          {
+            "row0": 3,
+            "ID": "3",
+            "Name": "Eva",
+            "Region": "North",
+            "Sales": "95",
+            "Details": "Poor"
+          },
+          {
+            "row_id": 4,
+            "ID": "4",
+            "Name": "David",
+            "Region": "North",
+            "Sales": "155",
+            "Details": "Poor"
+          },
+          {
+            "row_id": 5,
+            "ID": "5",
+            "Name": "David",
+            "Region": "West",
+            "Sales": "235",
+            "Details": "Excellent"
+          },
+          {
+            "row_id": 6,
+            "ID": "6",
+            "Name": "Bob",
+            "Region": "North",
+            "Sales": "163",
+            "Details": "Good"
+          },
+          {
+            "row_id": 7,
+            "ID": "7",
+            "Name": "Charlie",
+            "Region": "South",
+            "Sales": "187",
+            "Details": "Poor"
+          },
+          {
+            "row_id": 8,
+            "ID": "8",
+            "Name": "David",
+            "Region": "South",
+            "Sales": "218",
+            "Details": "Average"
+          },
+          {
+            "row_id": 9,
+            "ID": "9",
+            "Name": "Charlie",
+            "Region": "North",
+            "Sales": "242",
+            "Details": "Excellent"
+          },
+          {
+            "row_id": 10,
+            "ID": "10",
+            "Name": "Charlie",
+            "Region": "West",
+            "Sales": "167",
+            "Details": "Average"
+          },
+          {
+            "row_id": 11,
+            "ID": "11",
+            "Name": "Bob",
+            "Region": "West",
+            "Sales": "207",
+            "Details": "Excellent"
+          },
+          {
+            "row_id": 12,
+            "ID": "12",
+            "Name": "Charlie",
+            "Region": "South",
+            "Sales": "131",
+            "Details": "Excellent"
+          },
+          {
+            "row_id": 13,
+            "ID": "13",
+            "Name": "Charlie",
+            "Region": "East",
+            "Sales": "87",
+            "Details": "Excellent"
+          },
+          {
+            "row_id": 14,
+            "ID": "14",
+            "Name": "David",
+            "Region": "South",
+            "Sales": "194",
+            "Details": "Good"
+          },
+          {
+            "row_id": 15,
+            "ID": "15",
+            "Name": "Alice",
+            "Region": "East",
+            "Sales": "161",
+            "Details": "Average"
+          },
+          {
+            "row_id": 16,
+            "ID": "16",
+            "Name": "Charlie",
+            "Region": "South",
+            "Sales": "107",
+            "Details": "Excellent"
+          },
+          {
+            "row_id": 17,
+            "ID": "17",
+            "Name": "Alice",
+            "Region": "South",
+            "Sales": "208",
+            "Details": "Poor"
+          },
+          {
+            "row_id": 18,
+            "ID": "18",
+            "Name": "David",
+            "Region": "South",
+            "Sales": "124",
+            "Details": "Excellent"
+          },
+          {
+            "row_id": 19,
+            "ID": "19",
+            "Name": "David",
+            "Region": "North",
+            "Sales": "225",
+            "Details": "Good"
+          },
+          {
+            "row_id": 20,
+            "ID": "20",
+            "Name": "Eva",
+            "Region": "South",
+            "Sales": "135",
+            "Details": "Average"
+          },
+          {
+            "row_id": 21,
+            "ID": "21",
+            "Name": "Eva",
+            "Region": "South"
+          }
+        ]
+      }
+    ]
+  },
+  "children": [
+    {
+      "pdf_name": "child_1.pdf",
+      "path": "extracted_pdfs\\child_1.pdf",
+      "data": {
+        "tables": [
+          {
+            "table_id": "table_1",
+            "columns": [
+              "Region",
+              "Revenue",
+              "Growth%"
+            ],
+            "rows": [
+              {
+                "row_id": 1,
+                "Region": "North",
+                "Revenue": "130700",
+                "Growth%": "22"
+              },
+              {
+                "row_id": 2,
+                "Region": "South",
+                "Revenue": "145066",
+                "Growth%": "24"
+              },
+              {
+                "row_id": 3,
+                "Region": "East",
+                "Revenue": "88132",
+                "Growth%": "7"
+              },
+              {
+                "row_id": 4,
+                "Region": "West",
+                "Revenue": "140886",
+                "Growth%": "24"
+              }
+            ]
+          }
+        ]
+      },
+      "children": [
+        {
+          "pdf_name": "grandchild_1.pdf",
+          "path": "extracted_pdfs\\grandchild_1.pdf",
+          "data": {
+            "tables": [
+              {
+                "table_id": "grandchild_1",
+                "columns": [
+                  "Month",
+                  "Revenue (\u00b7)",
+                  "Target Achieved%"
+                ],
+                "rows": [
+                  {
+                    "row_id": 1,
+                    "Month": "Jan",
+                    "Revenue (\u00b7)": 9959,
+                    "Target Achieved%": 108
+                  },
+                  {
+                    "row_id": 2,
+                    "Month": "Feb",
+                    "Revenue (\u00b7)": 10014,
+                    "Target Achieved%": 101
+                  },
+                  {
+                    "row_id": 3,
+                    "Month": "Mar",
+                    "Revenue (\u00b7)": 9971,
+                    "Target Achieved%": 82
+                  },
+                  {
+                    "row_id": 4,
+                    "Month": "Apr",
+                    "Revenue (\u00b7)": 11209,
+                    "Target Achieved%": 85
+                  },
+                  {
+                    "row_id": 5,
+                    "Month": "May",
+                    "Revenue (\u00b7)": 13549,
+                    "Target Achieved%": 85
+                  },
+                  {
+                    "row_id": 6,
+                    "Month": "Jun",
+                    "Revenue (\u00b7)": 8899,
+                    "Target Achieved%": 97
+                  }
+                ]
+              }
+            ],
+            "non_tabular_summary": "The provided text contains a table with monthly revenue and target achievement percentages for grandchild_1.pdf."
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "pdf_name": "child_2.pdf",
+      "path": "extracted_pdfs\\child_2.pdf",
+      "data": {
+        "tables": [
+          {
+            "table_id": "table_1",
+            "columns": [
+              "Employee ID",
+              "Performance",
+              "Remarks"
+            ],
+            "rows": [
+              {
+                "row_id": 1,
+                "Employee ID": "E-001",
+                "Performance": "High",
+                "Remarks": "Needs Improvement"
+              },
+              {
+                "row_id": 2,
+                "Employee ID": "E-002"
+              }
+            ]
+          }
+        ]
+      },
+      "children": [
+        {
+          "pdf_name": "grandchild_2.pdf",
+          "path": "extracted_pdfs\\grandchild_2.pdf",
+          "data": {
+            "error": "Structured data file not found"
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

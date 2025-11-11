@@ -48,8 +48,7 @@ parser = JsonOutputParser()
 
 prompt = PromptTemplate(
     template="""
-You are a professional data extractor AI. Your task is to extract all structured data from the following PDF text.
-
+You are a professional data extractor with 40 years of experience. Your task is to extract all structured data from the following PDF text.
 The text may contain both tabular and non-tabular data.
 You MUST respond with a single JSON object containing "tables" and "non_tabular_summary".
 
@@ -60,16 +59,13 @@ You MUST respond with a single JSON object containing "tables" and "non_tabular_
   "tables": [
     {{
       "table_id": "table_1",
-      "columns": ["Header 1", "Header 2"],
-      "rows": [
-        {{"row_id": 1, "Header 1": "value", "Header 2": "value"}},
-        {{"row_id": 2, "Header 1": "value", "Header 2": "value"}}
-      ]
+      "columns": [[column names of the table]],
+      "rows": [[values for each row seperated by comma]]
     }}
   ]
 
 2. Non-tabular data:
-"non_tabular_summary": A concise summary of all non-tabular data.
+"non_tabular_summary": Extract all the non-tabular data from the document and generate a concise summary of it and store it.
 
 PDF text to analyze:
 {content}
